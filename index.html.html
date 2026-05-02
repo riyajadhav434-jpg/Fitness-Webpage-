@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fitness Website</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: linear-gradient(to right, #00c6ff, #0072ff);
+        }
+        header {
+            background: #111;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #222;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: yellow;
+        }
+        section {
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .card {
+            background: white;
+            width: 300px;
+            padding: 15px;
+            margin: 15px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px gray;
+            text-align: center;
+        }
+        img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        button {
+            padding: 10px;
+            background: #0072ff;
+            color: white;
+            border: none;
+            margin-top: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: green;
+        }
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>💪 My Fitness Website</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="workout.html">Workout</a>
+    <a href="diet.html">Diet</a>
+</nav>
+
+<section>
+    <div class="card">
+        <h2>Workout Plans</h2>
+        <img src="images/workout.jpg">
+        <p>Daily exercises for strong body.</p>
+        <a href="workout.html">
+            <button>Start Workout</button>
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>Healthy Diet</h2>
+        <img src="images/diet.jpg">
+        <p>Eat healthy and stay fit.</p>
+        <a href="diet.html">
+            <button>View Diet</button>
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Fitness Website</p>
+</footer>
+
+</body>
+</html>
